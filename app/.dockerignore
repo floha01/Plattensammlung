@@ -1,0 +1,6 @@
+# Nicht ins Image: lokale venv, Python-Cache, lokale Datenbank, macOS-Dateien
+env/
+__pycache__/
+*.pyc
+*.db
+.DS_Store
